@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in — ElderEase</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="auth">
+<section class="art"><a class="brand" href="index.html"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></span>ElderEase</a>
+<div class="hide-sm"><h1>Welcome back</h1><p>One sign-in for seniors, family, assistants and the ElderEase team. You go straight to your own app.</p></div><span></span></section>
+<section class="panel">
+<h2>Sign in</h2>
+<form class="form" id="f" novalidate>
+<label>Phone number<input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="0300 1234567" required></label>
+<label>Password<input id="password" name="password" type="password" autocomplete="current-password" required></label>
+<p class="err" id="err" role="alert"></p>
+<button class="primary" style="min-height:54px;font-size:18px">Sign in</button>
+</form>
+<p class="mute">New here? <a href="register.html">Create an account</a>. Assistants get their account from the ElderEase team.</p>
+<details id="serverBox" class="card" style="margin-top:8px"><summary><b>Server address</b> <span id="serverState" class="mute"></span></summary>
+<div class="form" style="margin-top:10px"><label>ElderEase backend address<input id="server" type="url" placeholder="http://localhost:3000" autocomplete="off"></label>
+<button type="button" id="serverSave">Save and test</button>
+<p class="mute" style="font-size:14px">The address of the computer running the ElderEase backend. Ask whoever runs it.</p></div></details>
+</section></div>
+<script defer src="js/config.js"></script><script defer src="js/core.js"></script><script defer src="js/login.js"></script>
+</body>
+</html>

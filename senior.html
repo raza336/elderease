@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14504D">
+<title>ElderEase</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body class="sr">
+<div id="ai-status" role="status" aria-live="polite"></div>
+<header class="bar"><div class="w"><span class="brand" id="brand"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></span><span id="brandName">ElderEase</span></span>
+<button class="langbtn" id="langBtn" data-ai="lang-toggle">اردو</button>
+<button class="sosbtn" id="sosBtn" data-ai="sos">SOS</button></div></header>
+<main class="w" id="screen" aria-live="polite"><p class="mute">Loading…</p></main>
+<div class="dock" id="dock"><div class="w">
+<div class="reply" id="reply"><span class="ai">AI</span><span id="replyText"></span></div>
+<form class="ask" id="askForm"><input id="askInput" data-ai="ask-box" autocomplete="off" enterkeyhint="send" aria-label="Tell the helper what you need"><button type="button" class="mic" id="micBtn" data-ai="mic" aria-label="Speak"></button><button class="send primary" id="sendBtn" aria-label="Send"></button></form>
+</div></div>
+<nav class="tabs" id="tabs"><div class="w" id="tabsIn"></div></nav>
+<div id="ai-hand" aria-hidden="true">AI</div>
+<script defer src="js/config.js"></script><script defer src="js/core.js"></script><script defer src="js/senior.js"></script>
+</body>
+</html>

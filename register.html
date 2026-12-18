@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create account — ElderEase</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="auth">
+<section class="art"><a class="brand" href="index.html"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></span>ElderEase</a>
+<div class="hide-sm"><h1>Set up in two minutes</h1><p>Family members usually create their own account first, then add their parent from the family dashboard — or link to a parent who already has the app using the 6-digit code in the parent's Profile.</p></div><span></span></section>
+<section class="panel">
+<h2>Create an account</h2>
+<div class="choice" role="group" aria-label="Account type">
+<button type="button" data-role="family" aria-pressed="true">I'm family<small class="mute">I look after a parent</small></button>
+<button type="button" data-role="senior" aria-pressed="false">I'm a senior<small class="mute">I need help myself</small></button>
+</div>
+<form class="form" id="f" novalidate>
+<label>Full name<input id="name" autocomplete="name" required maxlength="80"></label>
+<label>Phone number<input id="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="0300 1234567" required></label>
+<label id="areaL" class="hide">Area / address<small>So helpers know where to come</small><input id="area" autocomplete="street-address" maxlength="120" placeholder="e.g. G-9/2, Islamabad"></label>
+<label>Password<small>At least 8 characters</small><input id="password" type="password" autocomplete="new-password" minlength="8" required></label>
+<label id="pinL">Approval PIN<small>4–6 digits. You'll enter it to approve sensitive tasks like banking. Not your bank PIN.</small><input id="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="6"></label>
+<label id="langL" class="hide">Language<select id="lang"><option value="en">English</option><option value="ur">اردو (Urdu)</option></select></label>
+<p class="err" id="err" role="alert"></p>
+<button class="primary" style="min-height:54px;font-size:18px">Create account</button>
+</form>
+<p class="mute">Already have an account? <a href="login.html">Sign in</a></p>
+</section></div>
+<script defer src="js/config.js"></script><script defer src="js/core.js"></script><script defer src="js/register.js"></script>
+</body>
+</html>

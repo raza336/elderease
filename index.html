@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ElderEase — your personal assistant for everyday life</title>
+<meta name="description" content="Trained, background-checked helpers for hospital visits, medicines, rides, banking, paperwork and more. Seniors just tap or speak.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<style>
+.hero{background:var(--p);color:#fff}
+.hero .in{max-width:1180px;margin:auto;padding:22px 20px 80px}
+.hero nav{display:flex;align-items:center;gap:12px;margin-bottom:56px}
+.hero nav .brand{flex:1}
+.hero nav a.btn{color:#fff;background:#ffffff1f}
+.hero nav a.btn.accent{color:var(--a-ink);background:var(--a)}
+.hero h1{font-size:clamp(36px,5.5vw,60px);line-height:1.04;max-width:16ch}
+.hero p{font-size:20px;color:#cfe5e2;max-width:52ch;margin:18px 0 28px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .cta a{min-height:56px;font-size:18px;padding:0 24px}
+.band{max-width:1180px;margin:auto;padding:56px 20px;display:flex;flex-direction:column;gap:24px}
+.band h2{font-size:clamp(26px,3vw,36px)}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.who .card h3{font-size:22px}
+.who .card .ic{width:56px;height:56px;border-radius:16px;background:var(--s);color:#fff;display:grid;place-items:center}
+.who .card .ic svg{width:30px;height:30px}
+.svcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.svcs div{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-weight:700}
+.svcs svg{color:var(--s)}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;counter-reset:s}
+.flow div{border-top:6px solid var(--a);padding-top:10px}
+.flow b{display:block}
+footer{background:var(--p);color:#cfe5e2;padding:24px 20px;text-align:center}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+<nav><a class="brand" href="index.html"><span class="mk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></span>ElderEase</a>
+<a class="btn" href="login.html">Sign in</a><a class="btn accent" href="register.html">Create account</a></nav>
+<h1>Everyday help for your parents, one tap or one sentence away</h1>
+<p>Seniors press a big button or simply say what they need — “Mujhe kal hospital jana hai” — and a trained, background-checked assistant takes care of it. Family see everything as it happens.</p>
+<div class="cta"><a class="btn accent" href="register.html?role=family">Set up for my parent</a><a class="btn" style="background:#ffffff1f;color:#fff" href="register.html?role=senior">I'm a senior</a></div>
+</div></header>
+
+<section class="band"><h2>Three apps, one booking</h2>
+<div class="who">
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.5-7 8-7s8 3 8 7"/></svg></span><h3>For seniors</h3><p class="mute">Six huge buttons, an SOS button on every screen, and a helper that understands Urdu and English and operates the app for them.</p></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2 21c0-4 3-6.5 7-6.5s7 2.5 7 6.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c2.4.6 4 2.6 4 6.2"/></svg></span><h3>For family</h3><p class="mute">Live alerts, SOS location, approval for sensitive tasks like banking, reminders and billing — from anywhere.</p></div>
+<div class="card"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6zM9 12l2 2 4-4"/></svg></span><h3>For assistants</h3><p class="mute">ID-verified helpers get a clear task inbox, only the details a task needs, and their earnings. <a href="login.html">Assistant sign-in</a></p></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><h2>How it works</h2>
+<div class="flow"><div><b>1. Ask</b><span class="mute">Tap a button or speak</span></div><div><b>2. Confirm</b><span class="mute">“Is this right?” in plain words</span></div><div><b>3. Matched</b><span class="mute">A verified assistant is assigned</span></div><div><b>4. Done</b><span class="mute">Call, visit or delivery happens</span></div><div><b>5. Family told</b><span class="mute">With a short summary</span></div></div>
+</section>
+
+<section class="band" style="padding-top:0"><h2>Services</h2><div class="svcs" id="svcs"></div></section>
+<footer>ElderEase · <a href="login.html">Sign in</a> · <a href="register.html">Create account</a></footer>
+<script defer src="js/config.js"></script><script defer src="js/core.js"></script><script defer src="js/landing.js"></script>
+</body>
+</html>
