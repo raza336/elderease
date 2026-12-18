@@ -1,5 +1,4 @@
 /* ElderEase frontend settings.
-   Leave empty when the backend hosts these pages (the normal, hosted setup): the app talks to the address it was opened from.
-   Set it only when the pages are opened some other way, e.g. double-clicked from disk ('http://localhost:3000')
-   or hosted separately ('https://api.elderease.pk'). Users can also change it on the sign-in page under "Server address". */
-window.ELDEREASE_API_URL = '';
+   The address of the ElderEase backend. It runs on the owner's PC and is reachable through this ngrok address.
+   Change it here and push to update the website. Users can also override it on the sign-in page under "Server address". */
+window.ELDEREASE_API_URL = 'https://nakesha-repentant-pseudoevangelically.ngrok-free.dev';
